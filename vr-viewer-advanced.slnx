@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="VrPlayer.csproj" />
+  <Project Path="VrPlayer.Editor.csproj" />
+  <Project Path="VrPlayer.Tests.csproj" />
+</Solution>

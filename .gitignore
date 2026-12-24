@@ -1,0 +1,16 @@
+/Library/
+/Temp/
+/Logs/
+/Obj/
+/UserSettings/
+/Builds/
+/vendor/
+*.log
+*.csproj
+*.sln
+/.utmp/
+/.vscode/
+/test-results.xml
+/Assets/Resources/PerformanceTest*
+*.keystore
+*.jks

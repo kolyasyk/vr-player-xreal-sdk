@@ -1,0 +1,2 @@
+{ "name": "VrPlayer", "rootNamespace": "VrPlayer",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"], "autoReferenced": true }
